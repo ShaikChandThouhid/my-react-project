@@ -3,3 +3,10 @@
   padding: 0;
   box-sizing: border-box;
 }
+@font-face {
+  font-family:icons ;
+  src: url(/public/bb-icons.969d6ed8.woff2);
+}
+img{
+  width: 100%;
+}
