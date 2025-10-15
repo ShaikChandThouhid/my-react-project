@@ -15,6 +15,13 @@
   font-family: Geist Mono;
   src: url(/public/93f479601ee12b01-s.p.woff2);
 }
+@font-face {
+  font-family: Libre Caslon;
+  src: url(/public/LibreCaslonCondensed-Italic.3666ddb6.woff2);
+}
 img{
   width: 100%;
+}
+body{
+   background: #F2EDE5; 
 }
