@@ -7,6 +7,14 @@
   font-family:icons ;
   src: url(/public/bb-icons.969d6ed8.woff2);
 }
+@font-face {
+  font-family: Geist;
+  src: url(/public/4cf2300e9c8272f7-s.p.woff2);
+}
+@font-face {
+  font-family: Geist Mono;
+  src: url(/public/93f479601ee12b01-s.p.woff2);
+}
 img{
   width: 100%;
 }
