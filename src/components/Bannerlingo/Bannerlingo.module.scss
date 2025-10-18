@@ -1,0 +1,183 @@
+.bannerlingo{
+  font-family: Geist, sans-serif;
+  
+  padding: 10px 12px;
+  max-width: 1220px;
+    margin: 0 auto;
+    width: 100%;
+    margin-top: 90px;
+  position: relative;
+  @media screen and (min-width:1200px) {
+    padding: 30px 30px 5rem;
+  }
+  .title{
+        background-color: #002d2a;
+    padding: 30px;
+     margin-bottom: -287px;
+    min-height: 279px;
+    @media screen and (min-width:768px) {
+      min-height: 420px;
+      margin-bottom: -420px;
+    }
+    @media screen and (min-width:1200px) {
+      min-height: 513px;
+      margin-bottom: -513px;
+    }
+
+     
+    h2{
+      text-align: center;
+      width: 100%;
+       font-family: Libre Caslon;
+
+    color: #fff;
+    font-size: 2rem;
+    margin: 0;
+    line-height: 120%;
+    font-weight: 400;
+    animation: slideUpTitle var(--animate-duration, 1s) 
+ease-out var(--animate-delay, 1s) var(--animate-repeat, 1) forwards;
+@media screen and (min-width:768px) {
+          font-size: 2.5rem;
+        padding-bottom: 24px;
+        text-align: left;
+        position: absolute;
+        top: 6%;
+        transform: translateY(70%);
+        left: 58.5px;
+        width: auto;
+}
+@media screen and (min-width:1200px) {
+       top: 25%;
+       left: 105px;
+}
+    }
+    .button{
+      position: absolute;
+      bottom: 76px;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+       margin-left: 34px;
+      z-index: 2;
+         animation: slideUpTitle var(--animate-duration, 1s) 
+ease-out var(--animate-delay, 1s) var(--animate-repeat, 1) forwards;
+@media screen and (min-width:768px) {
+  display: none;
+}
+      a{
+      background-color: #fff;
+    color: #000;
+    padding: 12px 30px;
+    text-decoration: none;
+        display: inline-block;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 21.6px;
+    border: none;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    &::before{
+          content: "";
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    right: -7px;
+    bottom: -7px;
+    transition: all .3s;
+    z-index: 0;
+      border: 1px solid #fff;
+    }
+    &:hover::before {
+  transform: scale(0.8);
+  opacity: 0;
+  transition: all 0.3s ease-in;
+}
+      .arrow1{
+        
+              font-size: 0.875rem;
+    margin-left: 8px;
+    font-family: icons;
+    &::after{
+      content: "\e903";
+    }
+        
+      }
+      }
+    }
+  }
+  .veido{
+    video{
+      -webkit-clip-path: ellipse(140% 95% at 80% 120%);
+        clip-path: ellipse(140% 95% at 80% 120%);
+    height: 510px;
+    object-fit: cover;
+    object-position: 68% 80%;
+    display: block;
+    max-width: 100%;
+    @media screen and (min-width:768px) {
+              clip-path: ellipse(60% 135% at 100% 18%);
+              height: 420px;
+    }
+    @media screen and (min-width:1200px) {
+      height: 513px;
+    }
+    }
+  }
+  .button2{
+    display: none;
+    position: relative;
+         background-color: #f2ede5;
+    padding: 10px 24px;
+      text-decoration: none;
+    @media screen and (min-width:768px) {
+      display: block;
+              position: absolute;
+        bottom: 155px;
+        left: 50px;
+    }
+    @media screen and (min-width:1200px) {
+      bottom: 212px;
+        left: 99px;
+    }
+    a{
+         color: #000;
+         text-decoration: none;
+         font-weight: 600;
+      &::before{
+            content: "";
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    right: -7px;
+    bottom: -7px;
+    transition: all .3s;
+    border: 1px solid #f2ede5;
+      }
+          &:hover::before {
+  transform: scale(0.8);
+  opacity: 0;
+  transition: all 0.3s ease-in;
+}
+      .arrow{
+        
+              font-size: 0.875rem;
+    margin-left: 8px;
+    font-family: icons;
+    &::after{
+      content: "\e903";
+    }
+        
+      }
+    }
+  }
+}
+
+
+@keyframes slideUpTitle {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
