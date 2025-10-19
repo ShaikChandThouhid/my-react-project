@@ -5,67 +5,53 @@ import bannerVideo2 from './assets/banner2.mp4';
 import bannerVideo3 from './assets/banner3.mp4';
 import author from './assets/bebe-redblack.png'
 function Banner(){
-  const slides=[
+  const bannerData=[
     {
-    video: bannerVideo,
-    title:"Tips and Tricks of Celebrity Makeup Artists",
-    author: "By Team BeBe",
-    buttonText: "Dive in!",
-    buttonLink:"#",
+      id:1,
+      video: bannerVideo,
+      title:"The Best of Beauty: Every Iconic Beauty Look From Lakme Fashion Week 2025",
+      author:"By Team BeBe",
+      buttonText: "Dive in!",
     },
       {
-    video: bannerVideo2,
-    title:"Tips and Tricks of Celebrity Makeup Artists",
-    author: "By Team BeBe",
-    buttonText: "Dive in!",
-    buttonLink:"#",
+      id:2,
+      video: bannerVideo2,
+      title:"The Best of Beauty: Every Iconic Beauty Look From Lakme Fashion Week 2025",
+      author:"By Team BeBe",
+      buttonText: "Dive in!",
     },
       {
-    video: bannerVideo3,
-    title:"Tips and Tricks of Celebrity Makeup Artists",
-    author: "By Team BeBe",
-    buttonText: "Dive in!",
-    buttonLink:"#",
+      id:3,
+      video: bannerVideo3,
+      title:"The Best of Beauty: Every Iconic Beauty Look From Lakme Fashion Week 2025",
+      author:"By Team BeBe",
+      buttonText: "Dive in!",
     },
-  ];
-  const [current, setCurrent] =useState(0);
-  useEffect(()=>{const interval=setInterval(()=>{
-    setCurrent((prev)=>(prev+1)%slides.length);
-  },5000);
-  return()=>clearInterval(interval);
-  },[slides.length]);
-  const currentSlide=slides[current];
- return (
-    <div className={styles.sliderBanner}>
-      <div className={styles.banner}>
-        <div className={styles.videoBanner}>
-          {slides.map((slide, index) => (
-            <video
-              key={index}
-              src={slide.video}
-              autoPlay
-              muted
-              loop
-              className={`${styles.slide} ${index === current ? styles.active : ''}`}
-            ></video>
-          ))}
-        </div>
-
-        <div className={styles.content}>
-          <h2>{currentSlide.title}</h2>
-          <div className={styles.author}>
-            <div className={styles.authorImage}>
-              <img src={author} alt={currentSlide.author} />
+  ]
+  return(
+    <div className={styles.banner}>
+      <div className={styles.banneritems}>
+        {bannerData.map((item)=>(
+          <div key={item.id} className={styles.card}>
+          <div className={styles.cardvd}>
+            <video src={item.video} aria-label='banner video' autoPlay muted loop></video>
+          </div>
+          <div className={styles.cardcontent}>
+            <h2>{item.title}</h2>
+            <div className={styles.cardauthor}>
+              <div className={styles.authorimg}>
+                <img src={author} alt="author" />
+              </div>
+              <div className={styles.divider}></div>
+              <p>{item.author}</p>
             </div>
-            <div className={styles.divider}></div>
-            <p>By {currentSlide.author}</p>
-          </div>
-          <div className={styles.bannerButton}>
-            <a href={currentSlide.buttonLink}>
-              {currentSlide.buttonText} <span></span>
-            </a>
+            <div className={styles.bannerbutton}>
+              <a href="#">{item.buttonText} <span></span></a>
+            </div>
           </div>
         </div>
+        )
+        )}
       </div>
     </div>
   );

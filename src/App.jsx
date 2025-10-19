@@ -13,7 +13,7 @@ function App() {
   return (
     <>
       <Navbar />
-      {/* <Banner /> */}
+      <Banner />
       <Marquee/>
       <Skincare/>
       <Products/>
