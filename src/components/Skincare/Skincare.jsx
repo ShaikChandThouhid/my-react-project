@@ -1,27 +1,32 @@
 import styles from './Skincare.module.scss';
-import banner from './assets/articlebanner.avif'
-import banner2 from './assets/banner2.avif'
+import banner from './assets/skincarebanner.avif'
+import scroll1 from './assets/first.avif'
+import scroll2 from './assets/first1.avif'
+import scroll3 from './assets/first2.avif'
+import scroll4 from './assets/first3.avif'
+import scroll5 from './assets/first4.avif'
+import scroll6 from './assets/first5.avif'
+import skinscroll1 from './assets/sec.avif'
+import skinscroll2 from './assets/sec2.avif'
+import skinscroll3 from './assets/sec3.avif'
+import skinscroll4 from './assets/sec4.avif'
+import skinscroll5 from './assets/sev5.avif'
+import skinscroll6 from './assets/sec6.avif'
 import banner3 from './assets/banner3.avif'
-import banner5 from './assets/banner5.avif'
-import scroll1 from './assets/141923973.avif'
-import scroll2 from './assets/141996419.avif'
-import scroll3 from './assets/142001759.avif'
-import scroll4 from './assets/142038536.avif'
-import scroll5 from './assets/142045118.avif'
-import scroll6 from './assets/142065871.avif'
-import skinscroll1 from './assets/skinscroll1.avif'
-import skinscroll2 from './assets/skinscroll2.avif'
-import skinscroll3 from './assets/skinscroll3.avif'
-import skinscroll4 from './assets/skinscroll4.avif'
-import skinscroll5 from './assets/skinscroll5.avif'
-import skinscroll6 from './assets/skinscroll6.avif'
 import makeup1 from './assets/makeup1.avif'
 import makeup2 from './assets/makeup2.avif'
 import makeup3 from './assets/makeup3.avif'
 import makeup4 from './assets/makeup4.avif'
 import makeup5 from './assets/makeup5.avif'
 import makeup6 from './assets/makeup6.avif'
-import life1 from './assets/life1.avif'
+import banner4 from './assets/banner4.avif'
+import hair1 from './assets/hair1.avif'
+import hair2 from './assets/hair2.avif'
+import hair3 from './assets/hair3.avif'
+import hair4 from './assets/hair4.avif'
+import hair5 from './assets/hair5.avif'
+import hair6 from './assets/hair6.avif'
+import banner5 from './assets/banner5.avif'
 import life2 from './assets/life2.avif'
 import life3 from './assets/life3.avif'
 import life4 from './assets/life4.avif'
@@ -31,13 +36,12 @@ import bebeicon from './assets/bebe-icon.png'
 import shopbag from './assets/shop-bag.png'
 import shopgicon from './assets/shop-gicon.svg'
 import subauthor1 from './assets/141870942.avif'
-import hairscroll from './assets/hairscroll.avif'
 import { useState, useEffect } from 'react';
+
 
 function Article(){
   const categories =["All", "Skin", "Makeup", "Hair", "Lifestyle"];
   const [activeCategory, setActiveCategory] = useState("All");
-  const [fade, setFade] = useState(false);
   const banners={
    All:{
         image: banner,
@@ -47,7 +51,7 @@ function Article(){
     Datetime: "09 OCT 25",
    },
    Skin:{
-    image: banner2,
+    image: banner,
     author: "Shivani Pathak",
     title: "Long Haircuts for Women: 30+ Trendy Styles to Transform Your Look",
     readtime: "5 MIN READ",
@@ -61,7 +65,7 @@ function Article(){
     Datetime: "09 OCT 25",
    },
     Hair:{
-    image: banner3,
+    image: banner4,
     author: "Shivani Pathak",
     title: "Long Haircuts for Women: 30+ Trendy Styles to Transform Your Look",
     readtime: "5 MIN READ",
@@ -259,7 +263,7 @@ function Article(){
     },
      {
       id:19,
-      image: scroll3,
+      image: hair1,
       categories: "Hair",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
@@ -269,7 +273,7 @@ function Article(){
     },
       {
       id:20,
-      image: scroll2,
+      image: hair2,
       categories: "Hair",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
@@ -279,7 +283,7 @@ function Article(){
     },
       {
       id:21,
-      image: scroll4,
+      image: hair3,
       categories: "Hair",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
@@ -289,7 +293,7 @@ function Article(){
     },
       {
       id:22,
-      image: scroll1,
+      image: hair4,
       categories: "Hair",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
@@ -299,7 +303,7 @@ function Article(){
     },
       {
       id:23,
-      image: scroll5,
+      image: hair5,
       categories: "Hair",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
@@ -309,7 +313,7 @@ function Article(){
     },
       {
       id:24,
-      image: hairscroll,
+      image: hair6,
       categories: "Hair",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
@@ -319,7 +323,7 @@ function Article(){
     },
       {
       id:25,
-      image: life1,
+      image: hair3,
       categories: "Lifestyle",
       readTime: "3 MIN READ",
       dateTime: "7 OCT '25",
