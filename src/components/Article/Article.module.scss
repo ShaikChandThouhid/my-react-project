@@ -1,8 +1,10 @@
 .article{
   margin-top: 100px;
   font-family: Geist;
+    @media screen and (min-width:1024px) {
       max-width: 1220px;
       margin: auto;
+    }
   .articlelinks{
         padding: 2.25rem 1.3125rem;
     ul{
@@ -36,21 +38,112 @@
       @media screen and (min-width:1024px) {
         display: flex;
       }
-      .articlebanner{
+      .banner{
+       position: relative;
+        .articlebanner{
         margin-bottom: 30px;
+        position: relative;
         @media screen and (min-width:1024px) {
           width: 50%;
+        }
+         .share{
+          position: absolute;
+          right: 10px;
+          top: 20px;
+           font-family: icons;
+    padding: 0;
+    background: none;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .5);
+        &::after{
+          content: "";
+    color: #fff;
+    font-size: 1.5rem;
+        }
         }
         img{
           aspect-ratio: 1 / 1;
           object-fit: cover;
+          
+        }
+        .shadow{
+              position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgb(0, 0, 0) 15%, transparent);
         }
       }
-      .subbanners{
+      .bannertext{
+        position: absolute;
+    width: 100%;
+    bottom: 20px;
+    padding: 0 20px;
+    text-align: center;
+        .bannerauthor{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 15px;
+          margin-bottom: 8px;
+          .divider1{
+            border-top: 1px solid #fff;
+             width: 30%;
+          }
+          .authorimg{
+            width: 23px;
+          }
+          p{
+            font-size: .875rem;
+    line-height: 1.1875rem;
+    color: #fff;
+    font-weight: 500;
+          }
+          .divider2{
+            border-top: 1px solid #fff;
+             width: 30%;
+          }
+        }
+        h2{
+              font-size: 1.5rem;
+        line-height: 120%;
+         font-weight: 400;
+         font-family: Libre Caslon;
+         color: #FFF;
+        }
+        .bannerdate{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 11px;
+          padding-top: 18px;
+          p{
+            color: #fff;
+    text-transform: uppercase;
+    font-size: .75rem;
+    line-height: 1rem;
+    margin: 0;
+    font-weight: 500;
+          }
+          .dots{
+                border: 3px solid #e02c40;
+    border-radius: 100%;
+    margin: 0;
+    width: 4px;
+          }
+          .dateimg{
+            width: 18px;
+          }
+        }
+      }
+      }
+       .subbanners{
         display: flex;
         flex-wrap: nowrap;
         overflow-x: auto;
         overflow-y: hidden;
+        gap: 20px;
         @media screen and (min-width:1024px) {
           width: 50%;
           flex-wrap: wrap;
@@ -59,12 +152,95 @@
         overflow-y: auto;
         }
         .subbanner{
+          position: relative;
           .subbannerimg{
              width: 243px;
              img{
               height: 243px;
               object-fit: cover;
              }
+             .subshare{
+              position: absolute;
+                  top: 10px;
+                  right: 10px;
+               padding: 0;
+            background: none;
+            border: none;
+                   width: 32px;
+            height: 32px;
+             border-radius: 50%;
+            background: rgba(0, 0, 0, .5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+    &::after{
+          content: "";
+          font-family: icons;
+          color: #fff;
+          cursor: pointer;
+    }
+             }
+          }
+          .subbannercontent{
+            .subbannerdate{
+                  display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    font-size: .625rem;
+    font-weight: 500;
+    color: #000;
+    padding-top: 10px;
+    padding-bottom: 13px;
+    min-height: 44px;
+    position: relative;
+    .subdots{
+          width: 6px;
+    height: 6px;
+    background-color: #e02c40;
+    border-radius: 50%;
+    display: inline-block;
+    }
+    .subcart{
+      margin-left: auto;
+    }
+            }
+            h3{
+              color: #000;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.35rem;
+    text-align: left;
+    width: 100%;
+    max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    margin-bottom: 18px;
+            }
+            .subauthor{
+              display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: auto;
+              .subauthorimg{
+                width: 20px;
+                img{
+                  border-radius: 50px;
+                }
+              }
+              p{
+                color: #000;
+    font-size: .75rem;
+    font-weight: 500;
+    line-height: 16.2px;
+    text-align: left;
+              }
+            }
           }
         }
       }
