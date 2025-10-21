@@ -1,17 +1,30 @@
 .banner{
-  margin-top: 200px;
+  margin-top: 80px;
+  margin-bottom: 50px;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  position: relative;
   .banneritems{
     
-    
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    width: 100vw;
+    height: 770px;
     .card{
       position: relative;
+      flex:  0 0 100%;
+      scroll-snap-align: start;
+      transition: transform 0.5s ease-in-out;
       .cardvd{
       display: block;
     width: 100%;
     position: relative;
     video{
       height: 550px;
-      transform: scale(1.2);
+      transform: scale(1);
       object-fit: cover;
     }
     &::after{
@@ -31,7 +44,7 @@
       .cardcontent{
         z-index: 2;
         position: absolute;
-        
+        bottom:4px;
         background: #f2ede5;
         padding: 0 19px 17px;
         h2{
@@ -70,6 +83,7 @@
         }
         .bannerbutton{
           text-align: center;
+          margin-top: 40px;
              a{
                             font-family: Geist, sans-serif;
                       font-size: 1rem;
