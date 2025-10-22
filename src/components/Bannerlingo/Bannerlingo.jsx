@@ -10,7 +10,7 @@ function Bannerlingo(){
         </div>
       </div>
       <div className={styles.veido}>
-        <video src={dog} autoPlay loop muted></video>
+        <video src={dog} autoPlay loop muted playsInline></video>
       </div>
       <div className={styles.button2}>
         <a href="#">Open Beautypedia  <span className={styles.arrow}></span></a>

@@ -34,7 +34,7 @@ function Banner(){
         {bannerData.map((item)=>(
           <div key={item.id} className={styles.card}>
           <div className={styles.cardvd}>
-            <video src={item.video} aria-label='banner video' autoPlay muted loop></video>
+            <video src={item.video} aria-label='banner video' autoPlay muted loop playsInline></video>
           </div>
           <div className={styles.cardcontent}>
             <h2>{item.title}</h2>
