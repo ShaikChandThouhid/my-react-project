@@ -39,6 +39,9 @@
         background-repeat: no-repeat;
         z-index: 1;
         // animation: scrollbg 4s linear infinite;
+        @media screen and (min-width:768px) {
+          width: 50%;
+        }
     }
       }
       .cardcontent{
