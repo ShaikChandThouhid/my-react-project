@@ -1,10 +1,10 @@
 .article{
-  margin-top: 100px;
+  margin-bottom: 40px;
   font-family: Geist;
     @media screen and (min-width:1024px) {
       max-width: 1220px;
       margin: auto;
-      margin-top: 200px;
+      margin-bottom: 40px;
     }
   .articlelinks{
         padding: 2.25rem 1.3125rem;
@@ -173,6 +173,7 @@
       }
        .subbanners{
         display: flex;
+        gap: 20px;
         flex-wrap: nowrap;
         overflow-x: auto;
         overflow-y: hidden;
